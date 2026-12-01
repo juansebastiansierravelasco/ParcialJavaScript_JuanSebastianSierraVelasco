@@ -47,6 +47,7 @@
             <th>Identificación</th>
             <th>Nombre completo</th>
             <th>Correo electrónico</th>
+            <th>Fecha de Nacimiento</th>
             <th>Teléfono</th>
             <th>Cargo</th>
             <th>Acciones</th>
@@ -75,14 +76,27 @@
         <input type="text" id="nombreCompleto" name="nombreCompleto" required>
         <label for="email">Correo electrónico</label>
         <input type="email" id="email" name="email" required>
+
+        <label for="nacimiento">Fecha de Nacimiento</label>
+        <input type="text" id="nacimiento" name="nacimiento" required>
+
         <label for="telefono">Teléfono</label>
         <input type="tel" id="telefono" name="telefono" required>
-        <label for="cargo">Cargo</label>
+        <label for="genero">genero</label>
+        
+        <select id="genero" name="genero" required>
+        <option value="">Selecciona un genero</option>
+        <option value="Masculino">Masculino</option>
+        <option value="Femenino">Femenino</option>
+        <option value="Otro">Otro</option>
+        </select>
 
+        <label for="cargo">Cargo</label>
         <select id="cargo" name="cargo" required>
         <option value="">Selecciona un cargo</option>
         <option value="Administrativo">Administrativo</option>
         <option value="Docente">Docente</option>
+        <option value="Estudiante">Estudiante</option>
         </select>
 
         <label for="contrasena">Contraseña</label>

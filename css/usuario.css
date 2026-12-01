@@ -113,7 +113,7 @@ button:focus-visible {
 #formulario-registro {
     display: none;
     background-color: white;
-    padding: 25px;
+    padding: 20px;
     margin-top: 30px;
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
@@ -126,13 +126,14 @@ button:focus-visible {
 
 #formulario-usuario {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
+    grid-template-columns: 8fr;
+    gap: 20px;
 }
 
 #formulario-usuario label {
     font-weight: bold;
     color: #493078;
+    
 }
 
 #formulario-usuario input,

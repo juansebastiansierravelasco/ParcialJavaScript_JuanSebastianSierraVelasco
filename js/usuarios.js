@@ -39,7 +39,7 @@ function mostrarUsuarios(lista = usuarios) {
         const celda = document.createElement("td");
 
         celda.textContent = "No se encontraron usuarios.";
-        celda.colSpan = 6;
+        celda.colSpan = 10;
 
         fila.appendChild(celda);
         listaUsuarios.appendChild(fila);
@@ -63,13 +63,23 @@ function mostrarUsuarios(lista = usuarios) {
         celdaEmail.textContent = usuario.email;
         fila.appendChild(celdaEmail);
 
+        const celdanacimiento=document.createElement("td")
+        celdanacimiento.textContent = usuario.nacimiento;
+        fila.appendChild(celdanacimiento);
+
         const celdaTelefono = document.createElement("td");
         celdaTelefono.textContent = usuario.telefono;
         fila.appendChild(celdaTelefono);
 
+        const celdagenero=document.createElement("td");
+        celdagenero.textContent=usuario.genero;
+        fila.appendChild(celdagenero);
+
         const celdaCargo = document.createElement("td");
         celdaCargo.textContent = usuario.cargo;
         fila.appendChild(celdaCargo);
+
+    
 
         const celdaAcciones = document.createElement("td");
 
@@ -84,7 +94,9 @@ function mostrarUsuarios(lista = usuarios) {
             document.getElementById("identificacion").value = usuario.identificacion;
             document.getElementById("nombreCompleto").value = usuario.nombreCompleto;
             document.getElementById("email").value = usuario.email;
+            document.getElementById("nacimiento").value=usuario.nacimiento;
             document.getElementById("telefono").value = usuario.telefono;
+            document.getElementById("genero").value=usuario.genero;
             document.getElementById("cargo").value = usuario.cargo;
             document.getElementById("contrasena").value = usuario.contrasena;
 
@@ -176,9 +188,14 @@ formularioUsuario.addEventListener("submit", (evento) => {
     const identificacion = campoIdentificacion.value.trim();
     const nombreCompleto = document.getElementById("nombreCompleto").value.trim();
     const email = document.getElementById("email").value.trim();
+    const nacimiento=document.getElementById("nacimiento").value.trim();
     const telefono = campoTelefono.value.trim();
     const cargo = document.getElementById("cargo").value.trim();
+    
     const contrasena = document.getElementById("contrasena").value;
+
+
+    const genero=document.getElementById("genero").value;
 
     if (!/^[0-9]+$/.test(identificacion)) {
         alert("La identificación solamente debe contener números.");
@@ -208,6 +225,8 @@ formularioUsuario.addEventListener("submit", (evento) => {
         identificacion: identificacion,
         nombreCompleto: nombreCompleto,
         email: email,
+        nacimiento:nacimiento,
+        genero:genero,
         telefono: telefono,
         cargo: cargo,
         contrasena: contrasena
