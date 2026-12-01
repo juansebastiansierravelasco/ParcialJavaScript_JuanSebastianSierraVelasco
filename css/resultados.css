@@ -1,0 +1,238 @@
+:root {
+    --color-primary: #493078;
+    --color-secondary: #7655A6;
+    --color-background: #F4F1F9;
+    --color-white: #FFFFFF;
+    --color-text: #302B3D;
+    --color-text-light: #777184;
+    --color-border: #DDD6E8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+.contenedor-resultados {
+    flex: 1;
+}
+
+.encabezado {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 25px 5%;
+}
+
+.encabezado h1 {
+    margin-bottom: 5px;
+}
+
+.encabezado p {
+    color: #E5DDF0;
+}
+
+.contenedor-resultados {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.encabezado-seccion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.encabezado-seccion h2 {
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.encabezado-seccion p {
+    color: var(--color-text-light);
+}
+
+.boton-volver {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 11px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton-volver:hover {
+    background-color: var(--color-secondary);
+}
+
+.contenedor-tabla {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.titulo-tabla {
+    margin-bottom: 20px;
+    color: var(--color-primary);
+}
+
+.tabla-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+thead {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+}
+
+tbody tr:hover {
+    background-color: var(--color-background);
+}
+
+.mensaje-vacio {
+    text-align: center;
+    color: var(--color-text-light);
+    padding: 25px;
+    display: none;
+}
+
+.boton-eliminar {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.boton-eliminar:hover {
+    background-color:#A78BFA;
+}
+
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-align: center;
+    padding: 20px 15px;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #E6DDF2;
+}
+
+
+@media (min-width: 901px) {
+    .contenedor-resultados {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .contenedor-tabla {
+        padding: 25px;
+    }
+}
+
+/* Tabletas */
+@media (min-width: 601px) and (max-width: 900px) {
+    .contenedor-resultados {
+        width: 95%;
+        margin: 30px auto;
+    }
+
+    .encabezado-seccion {
+        gap: 15px;
+    }
+
+    .contenedor-tabla {
+        padding: 20px;
+    }
+
+    th,
+    td {
+        padding: 12px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .encabezado {
+        padding: 22px 15px;
+    }
+
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    .contenedor-resultados {
+        width: 95%;
+        margin: 25px auto;
+    }
+
+    .encabezado-seccion {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .encabezado-seccion h2 {
+        font-size: 21px;
+    }
+
+    .boton-volver {
+        width: 100%;
+        text-align: center;
+    }
+
+    .contenedor-tabla {
+        padding: 15px;
+    }
+
+    .titulo-tabla {
+        font-size: 18px;
+    }
+
+    table {
+        min-width: 750px;
+    }
+
+    th,
+    td {
+        padding: 11px;
+        font-size: 14px;
+    }
+
+    .mensaje-vacio {
+        padding: 20px 10px;
+        font-size: 14px;
+    }
+
+    .footer {
+        padding: 18px 10px;
+    }
+}
